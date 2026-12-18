@@ -1,32 +1,139 @@
-<h1 align="center">Hi 👋, I'm Rounak Sharma</h1>
-<h3 align="center">Transforming my GitHub activity into a clear, professional engineering story.”</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rounaksharma19&label=Profile%20views&color=0e75b6&style=flat" alt="rounaksharma19" /> </p>
+# Hi, I'm Rounak Sharma 👋
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rounaksharma19" alt="rounaksharma19" /></a> </p>
+### Full-Stack Software Developer | React.js · Next.js · TypeScript · Node.js | AI Engineering
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+Building scalable web applications and exploring practical applications of AI.
 
-- 🔭 I’m currently working on **FullPage Screenshot**
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rounaksharma19.github.io/Portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-RounakSharma19-181717?style=for-the-badge&logo=github)](https://github.com/RounakSharma19)
+[![npm](https://img.shields.io/badge/npm-globaly--i18n-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/globaly-i18n)
 
-- 👨‍💻 All of my projects are available at [https://rounaksharma19.github.io/Portfolio/](https://rounaksharma19.github.io/Portfolio/)
+</div>
 
-- 💬 Ask me about **React, Javascript, Typescript, Nodejs, expressjs, MongoDB, CI/CD, Docker etc..**
+---
 
-- 📫 How to reach me **rounaksharma808@gmail.com**
+## About Me
 
-- ⚡ Fun fact **If it works but isn’t readable, I’m not done yet.**
+I'm a **Full-Stack Software Developer with 5+ years of professional experience**, specialising in modern JavaScript and TypeScript application development. I enjoy building maintainable interfaces, designing API-driven systems, improving application performance, and creating reusable software.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/rounak sharrma" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rounak sharrma" height="30" width="40" /></a>
-</p>
+I'm currently pursuing an **M.Sc. in Industrial Informatics at Hochschule Emden/Leer, Germany**, while expanding my knowledge of AI engineering and AI-powered application development.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://appwrite.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" alt="appwrite" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://mochajs.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg" alt="mocha" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://github.com/puppeteer/puppeteer" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pptrdev/pptrdev-official.svg" alt="puppeteer" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+- 🎓 Master's student in Industrial Informatics at Hochschule Emden/Leer.
+- 💻 Experienced in frontend and backend development with React, Next.js, TypeScript, Node.js and REST APIs.
+- 🤖 Exploring LLMs, Transformer architectures, RAG, embeddings, prompt engineering, AI agents and MCP.
+- 📦 Creator of **[Globaly i18n](https://www.npmjs.com/package/globaly-i18n)**, a JavaScript and TypeScript internationalisation package.
+- 🎯 Open to **Working Student and Internship opportunities** in Software Development and AI Engineering in Germany.
+- 📫 Reach me at **[rounaksharrma6@gmail.com](mailto:rounaksharrma6@gmail.com)**.
+- 🌐 Explore my work: **[rounaksharma19.github.io/Portfolio](https://rounaksharma19.github.io/Portfolio/)**.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rounaksharma19&show_icons=true&locale=en&layout=compact" alt="rounaksharma19" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rounaksharma19&show_icons=true&locale=en" alt="rounaksharma19" /></p>
+## Technical Skills
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rounaksharma19&" alt="rounaksharma19" /></p>
+| Area | Technologies |
+|---|---|
+| **Frontend** | JavaScript, TypeScript, React.js, Next.js, HTML5, CSS3, Tailwind CSS, Material UI, Bootstrap, Sass/SCSS, Framer Motion |
+| **State & Data Fetching** | Redux Toolkit, Redux, Redux-Saga, TanStack Query, RTK Query |
+| **Backend** | Node.js, NestJS, Express.js, RESTful APIs, GraphQL, JWT Authentication |
+| **Databases** | MongoDB, MySQL, Redis |
+| **Forms & Validation** | Formik, React Hook Form, Yup, Zod |
+| **AI Engineering** | Transformer Architectures, LLMs, Embeddings, RAG, AI Chatbots, AI Agents, Prompt Engineering, OpenAI API, MCP |
+| **Tools & DevOps** | Git, GitHub, Jenkins, CI/CD, Docker, Turborepo, Swagger, Postman, npm, pnpm |
+| **Practices** | Responsive UI, API Integration, Performance Optimisation, Debugging, Code Quality, AI-Assisted Development |
+
+---
+
+## Featured Project
+
+### [Globaly i18n](https://www.npmjs.com/package/globaly-i18n)
+
+A JavaScript and TypeScript internationalisation library designed to simplify multilingual support in modern applications.
+
+- Implemented dynamic language loading and namespace-based translation.
+- Designed translation APIs for efficient processing and a minimal bundle size.
+- Added TypeScript support to improve type safety and developer experience.
+- Managed package versioning, documentation, releases and maintenance.
+
+**Explore:** [npm package](https://www.npmjs.com/package/globaly-i18n) · [GitHub repository](https://github.com/RounakSharma19/globaly-i18n)
+
+---
+
+## Professional Experience
+
+**Lead Software Engineer — Persistent Systems**  
+*February 2026 – September 2026 · Bengaluru, India*
+- Built Prospect and Customer Management modules using React and TypeScript.
+- Developed reusable UI components and integrated frontend workflows with REST APIs.
+- Implemented Node.js endpoints and MySQL operations for customer and prospect management.
+- Authored agent instruction and workflow files for OpenAI Codex.
+
+**Software Developer — Motion Education Private Limited**  
+*June 2024 – December 2025 · Bengaluru, India*
+- Developed a digital learning marketplace for JEE and NEET study resources.
+- Improved data fetching and caching with TanStack Query.
+- Implemented course categorisation, bookmarking, assessments and payment gateway workflows.
+- Built Node.js REST APIs and managed MySQL data operations.
+
+**Software Developer — Corpusvision Technologies Pvt. Ltd.**  
+*May 2023 – June 2024 · Remote, India*
+- Developed a centralised partner and service management dashboard.
+- Built reusable React components and delivered interfaces using TypeScript, Redux and Material UI.
+- Modernised a legacy application with a React-based frontend, reducing page load time from over five seconds to one second.
+- Introduced a monorepo architecture and improved development workflows.
+
+**Software Engineer — Smart Food Safe Pvt. Ltd.**  
+*March 2022 – February 2023 · Bengaluru, India*
+- Developed PDF e-signing and reporting capabilities.
+- Delivered a Progressive Web App and implemented PDF and Excel reporting workflows.
+- Built backend services and REST APIs using Node.js, Express.js and MongoDB.
+- Created data visualisation and export modules for supplier evaluation and risk assessment.
+
+---
+
+## Education
+
+**M.Sc. Industrial Informatics**  
+[Hochschule Emden/Leer](https://www.hs-emden-leer.de/) · Germany  
+September 2026 – Present
+
+**Master of Computer Applications (MCA)**  
+Sir Mokshagundam Visvesvaraya Institute of Technology · Bengaluru, India  
+September 2018 – September 2020 · CGPA: 7.3
+
+**Bachelor of Computer Applications (BCA)**  
+VidyaVahini First Grade College · Bengaluru, India  
+June 2015 – May 2018 · CGPA: 7.5
+
+---
+
+## Languages
+
+- English — C1
+- German — A2
+- Hindi — C2
+- Kannada — C2
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=RounakSharma19&show_icons=true&hide_border=true&rank_icon=github" alt="Rounak's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RounakSharma19&layout=compact&hide_border=true" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=RounakSharma19&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+**“If it works but isn't readable, I'm not done yet.”**
+
+Thanks for visiting my profile! Feel free to explore my repositories and connect.
+
+</div>
