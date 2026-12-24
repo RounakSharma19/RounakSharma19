@@ -4,11 +4,12 @@
 
 ### Full-Stack Software Developer | React.js · Next.js · TypeScript · Node.js | AI Engineering
 
-Building scalable web applications and exploring practical applications of AI.
+Building scalable web applications, developer tools, browser products, and practical AI-powered experiences.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rounaksharma19.github.io/Portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-RounakSharma19-181717?style=for-the-badge&logo=github)](https://github.com/RounakSharma19)
 [![npm](https://img.shields.io/badge/npm-globaly--i18n-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/globaly-i18n)
+[![Zenvora](https://img.shields.io/badge/Chrome%20Extension-Zenvora-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/zenvora/aiiigcglnnnclihnnblmgadigggkknie?hl=en&authuser=0)
 
 </div>
 
@@ -16,17 +17,47 @@ Building scalable web applications and exploring practical applications of AI.
 
 ## About Me
 
-I'm a **Full-Stack Software Developer with 5+ years of professional experience**, specialising in modern JavaScript and TypeScript application development. I enjoy building maintainable interfaces, designing API-driven systems, improving application performance, and creating reusable software.
+I'm a **Full-Stack Software Developer with 5+ years of professional experience**, specialising in modern JavaScript and TypeScript application development. I enjoy building maintainable interfaces, designing API-driven systems, improving application performance, and creating useful products from idea to release.
 
 I'm currently pursuing an **M.Sc. in Industrial Informatics at Hochschule Emden/Leer, Germany**, while expanding my knowledge of AI engineering and AI-powered application development.
 
 - 🎓 Master's student in Industrial Informatics at Hochschule Emden/Leer.
 - 💻 Experienced in frontend and backend development with React, Next.js, TypeScript, Node.js and REST APIs.
 - 🤖 Exploring LLMs, Transformer architectures, RAG, embeddings, prompt engineering, AI agents and MCP.
+- 🧩 Builder of **[Zenvora]( https://chromewebstore.google.com/detail/zenvora/aiiigcglnnnclihnnblmgadigggkknie?hl=en&authuser=0 )**, a Chrome extension available on the Chrome Web Store.
 - 📦 Creator of **[Globaly i18n](https://www.npmjs.com/package/globaly-i18n)**, a JavaScript and TypeScript internationalisation package.
 - 🎯 Open to **Working Student and Internship opportunities** in Software Development and AI Engineering in Germany.
 - 📫 Reach me at **[rounaksharrma6@gmail.com](mailto:rounaksharrma6@gmail.com)**.
 - 🌐 Explore my work: **[rounaksharma19.github.io/Portfolio](https://rounaksharma19.github.io/Portfolio/)**.
+
+---
+
+## Products & Open Source
+
+### 🧩 [Zenvora — Chrome Extension]( https://chromewebstore.google.com/detail/zenvora/aiiigcglnnnclihnnblmgadigggkknie?hl=en&authuser=0 )
+
+A browser extension I built and published on the Chrome Web Store. Zenvora represents my work in browser-based product development, turning an idea into a user-facing extension and taking it through release and store review.
+
+[![Available on Chrome Web Store](https://img.shields.io/badge/Available%20on-Chrome%20Web%20Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/zenvora/aiiigcglnnnclihnnblmgadigggkknie?hl=en&authuser=0)
+
+### 📦 [Globaly i18n](https://www.npmjs.com/package/globaly-i18n)
+
+A JavaScript and TypeScript internationalisation library designed to simplify multilingual support in modern applications.
+
+- Implemented dynamic language loading and namespace-based translation.
+- Designed translation APIs for efficient processing and a minimal bundle size.
+- Added TypeScript support to improve type safety and developer experience.
+- Managed package versioning, documentation, releases and maintenance.
+
+**Explore:** [npm package](https://www.npmjs.com/package/globaly-i18n) · [GitHub repository](https://github.com/RounakSharma19/globaly-i18n)
+
+### 🎬 [Namaste Video AI](https://github.com/RounakSharma19/namaste-video-ai)
+
+An AI-powered educational video-generation project focused on exploring workflows for transforming learning topics into engaging video content.
+
+### 📄 [Parseon](https://github.com/RounakSharma19/Parseon)
+
+A TypeScript and Node.js document-processing library project aimed at building reusable document ingestion and processing foundations for RAG applications.
 
 ---
 
@@ -38,25 +69,9 @@ I'm currently pursuing an **M.Sc. in Industrial Informatics at Hochschule Emden/
 | **State & Data Fetching** | Redux Toolkit, Redux, Redux-Saga, TanStack Query, RTK Query |
 | **Backend** | Node.js, NestJS, Express.js, RESTful APIs, GraphQL, JWT Authentication |
 | **Databases** | MongoDB, MySQL, Redis |
-| **Forms & Validation** | Formik, React Hook Form, Yup, Zod |
 | **AI Engineering** | Transformer Architectures, LLMs, Embeddings, RAG, AI Chatbots, AI Agents, Prompt Engineering, OpenAI API, MCP |
 | **Tools & DevOps** | Git, GitHub, Jenkins, CI/CD, Docker, Turborepo, Swagger, Postman, npm, pnpm |
-| **Practices** | Responsive UI, API Integration, Performance Optimisation, Debugging, Code Quality, AI-Assisted Development |
-
----
-
-## Featured Project
-
-### [Globaly i18n](https://www.npmjs.com/package/globaly-i18n)
-
-A JavaScript and TypeScript internationalisation library designed to simplify multilingual support in modern applications.
-
-- Implemented dynamic language loading and namespace-based translation.
-- Designed translation APIs for efficient processing and a minimal bundle size.
-- Added TypeScript support to improve type safety and developer experience.
-- Managed package versioning, documentation, releases and maintenance.
-
-**Explore:** [npm package](https://www.npmjs.com/package/globaly-i18n) · [GitHub repository](https://github.com/RounakSharma19/globaly-i18n)
+| **Practices** | Responsive UI, API Integration, Performance Optimisation, Debugging, Code Quality, Product Development, AI-Assisted Development |
 
 ---
 
